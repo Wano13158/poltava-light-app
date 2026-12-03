@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Світло Полтава</string>
+    <string name="notification_channel_name">Графіки відключення світла</string>
+    <string name="notification_channel_desc">Сповіщення про наближення вимкнення або увімкнення світла</string>
+    <string name="widget_description">Віджет графіка та таймера відключень світла у Полтаві</string>
+</resources>

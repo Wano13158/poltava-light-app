@@ -1,0 +1,14 @@
+*.apk
+*.aab
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+local.properties
+releases/
+__pycache__/
+*.pyc
+.env
+telegram_bot/subscribers.json

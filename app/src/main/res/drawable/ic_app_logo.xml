@@ -1,0 +1,80 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Background squircle -->
+    <path
+        android:pathData="M 10,2 C 4,2 2,4 2,10 L 2,38 C 2,44 4,46 10,46 L 38,46 C 44,46 46,44 46,38 L 46,10 C 46,4 44,2 38,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="2"
+                android:startY="2"
+                android:endX="46"
+                android:endY="46"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1E2638" />
+                <item android:offset="1.0" android:color="#FF0D111A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer Glow Ring / Border -->
+    <path
+        android:pathData="M 10,2 C 4,2 2,4 2,10 L 2,38 C 2,44 4,46 10,46 L 38,46 C 44,46 46,44 46,38 L 46,10 C 46,4 44,2 38,2 Z"
+        android:strokeWidth="1.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="2"
+                android:startY="2"
+                android:endX="46"
+                android:endY="46"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFD54F" />
+                <item android:offset="0.5" android:color="#FF00E5FF" />
+                <item android:offset="1.0" android:color="#FFFFB300" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lightbulb glass contour -->
+    <path
+        android:pathData="M 24,9 C 18.5,9 14,13.5 14,19 C 14,22.8 16.2,26.1 19.5,27.8 L 19.5,31 C 19.5,31.6 19.9,32 20.5,32 L 27.5,32 C 28.1,32 28.5,31.6 28.5,31 L 28.5,27.8 C 31.8,26.1 34,22.8 34,19 C 34,13.5 29.5,9 24,9 Z"
+        android:fillColor="#22FFD54F"
+        android:strokeColor="#FFFFD54F"
+        android:strokeWidth="1.5" />
+
+    <!-- Bulb base screw contacts -->
+    <path
+        android:pathData="M 21,34 L 27,34 M 22,36.5 L 26,36.5"
+        android:strokeColor="#FFB0BEC5"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Electric Lightning Bolt inside bulb -->
+    <path
+        android:pathData="M 25,12 L 20,20 L 23.5,20 L 22.5,27 L 28.5,18 L 24.5,18 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="20"
+                android:startY="12"
+                android:endX="28"
+                android:endY="27"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFEB3B" />
+                <item android:offset="0.7" android:color="#FFFF9800" />
+                <item android:offset="1.0" android:color="#FFFF5722" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Radiating Light Rays -->
+    <path
+        android:pathData="M 24,5 L 24,7 M 13,11 L 14.5,12.5 M 35,11 L 33.5,12.5 M 9,19 L 11,19 M 39,19 L 37,19"
+        android:strokeColor="#80FFD54F"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+</vector>
