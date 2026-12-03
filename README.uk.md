@@ -2,7 +2,10 @@
 
 > **[🇬🇧 English version](README.md)**
 
-**Android-додаток** на **Kotlin та Jetpack Compose** (`ua.poltava.light`, v2.0.2) для відстеження графіків погодинних відключень електроенергії у **Полтаві та Полтавській області** (АТ «Полтаваобленерго»), із віджетом на робочий стіл, сповіщеннями та Telegram-ботом для оновлень (**[@Poltava_light_app_bot](https://t.me/Poltava_light_app_bot)**).
+**Android-додаток** на **Kotlin та Jetpack Compose** (`ua.poltava.light`, v2.0.2) для відстеження графіків погодинних відключень електроенергії у **Полтаві та Полтавській області** (АТ «Полтаваобленерго»), із віджетом на робочий стіл та сповіщеннями.
+
+- 📥 **Завантажити APK:** [GitHub Releases](https://github.com/Wano13158/poltava-light-app/releases/latest)
+- 🤖 **Telegram-бот для оновлень:** [@Poltava_light_app_bot](https://t.me/Poltava_light_app_bot)
 
 ---
 
@@ -12,19 +15,13 @@
 - **Пошук черги за адресою (`AddressRepository`):** швидке визначення вашої черги або вибір вручну.
 - **Віджет на головний екран (`OutageWidgetProvider`):** відображення статусу та черги прямо на робочому столі Android.
 - **Фонові сповіщення (`OutageCheckWorker`, `OutageAlarmReceiver`, `BootReceiver`):** нагадування перед відключенням/ввімкненням світла (працюють навіть після перезавантаження телефону).
-- **Telegram-бот оновлень (`telegram_bot/bot.py`, `publish_apk.sh`):** автоматична збірка APK та розсилка нових версій підписникам через **@Poltava_light_app_bot**.
 
 ---
 
-## 🛠️ Збірка та запуск
+## 🛠️ Збірка з вихідного коду
 
-1. **Android-додаток:**
-   Відкрийте в **Android Studio** або зберіть через Gradle:
-   ```bash
-   ./gradlew assembleDebug
-   ```
-2. **Telegram-бот оновлень (опціонально):**
-   ```bash
-   export BOT_TOKEN="ваш_токен_бота"
-   python3 telegram_bot/bot.py
-   ```
+Відкрийте в **Android Studio** або зберіть через Gradle:
+
+```bash
+./gradlew assembleDebug
+```
